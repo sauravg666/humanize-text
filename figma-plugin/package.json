@@ -1,0 +1,16 @@
+{
+  "name": "humanize-text-figma-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Score and rewrite AI-flavored text inside Figma frames.",
+  "scripts": {
+    "build": "node esbuild.config.js",
+    "watch": "node esbuild.config.js --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.100.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.4.0"
+  }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>/*INLINE_CSS*/</style>
+</head>
+<body>
+  <div class="toolbar">
+    <h1>Humanize Text</h1>
+    <button id="rescan">Rescan</button>
+  </div>
+
+  <div id="banner" class="banner" style="display:none"></div>
+
+  <div id="summary" class="summary" style="display:none">
+    <div><span class="score" id="score">—</span><span class="out">/100 human</span></div>
+    <div class="meta" id="meta"></div>
+    <div class="cats" id="cats"></div>
+  </div>
+
+  <div id="list" class="list">
+    <div class="empty">Select one or more frames in Figma, then click <b>Rescan</b>.</div>
+  </div>
+
+  <div class="footer">
+    <span class="count" id="count"></span>
+    <button id="apply" class="primary" disabled>Apply selected</button>
+  </div>
+
+  <script>/*INLINE_JS*/</script>
+</body>
+</html>
